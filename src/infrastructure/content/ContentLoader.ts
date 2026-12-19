@@ -35,8 +35,7 @@ export class ContentLoader {
    * Safely parses YAML string without evaluating arbitrary code,
    * then validates the resulting object against the provided Zod schema.
    */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  public static parseYaml<T>(yamlText: string, schema: ZodType<T, any, any>, sourceName?: string): T {
+  public static parseYaml<T>(yamlText: string, schema: ZodType<T>, sourceName?: string): T {
     let parsed: unknown;
 
     try {
