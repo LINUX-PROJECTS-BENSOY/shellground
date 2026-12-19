@@ -61,7 +61,7 @@ export const ConceptMasteryRecordSchema = z.object({
 
 export const SettingRecordSchema = z.object({
   key: z.string().min(1),
-  value: z.unknown(),
+  value: z.unknown().optional(),
   updatedAt: z.string(),
 });
 
